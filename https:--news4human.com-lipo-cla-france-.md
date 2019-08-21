@@ -1,0 +1,3 @@
+Methylsynephrine (14mg): A compound this is almost identical to synephrine. The handiest distinction is it has a further molecule. However, the FDA states Methamphetamine [Lipo CLA](https://news4human.com/lipo-cla-france/) does not meet the “statutory definition of a dietary factor” and has already taken action against some of corporations for misrepresenting it as a nutritional aspect. Caffeine Anhydrous (130mg): A fast-performing form of caffeine that may be precise for offering more strength and cognizance. 
+
+[https://news4human.com/lipo-cla-france/](https://news4human.com/lipo-cla-france/)
